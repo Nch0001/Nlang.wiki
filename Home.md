@@ -10,6 +10,8 @@
 ### final[^final]
 ### const[^const]
 
+***
+
 # Class Definition Types
 ### class[^class1]
 ### abstract[^abstract]
@@ -33,6 +35,8 @@
 ### String[^string]
 ### Boolean[^boolean]
 
+***
+
 # Type inline
 ### byte
 ### short
@@ -44,19 +48,27 @@
 ### bool
 ### void[^void]
 
+***
+
 # Constants
 ### null
 ### True
 ### False
+
+***
 
 # Conditionals
 ### if[^if]
 ### elif[^elif]
 ### else[^else]
 
+***
+
 # Operands
 ### ^
 ### %
+
+***
 
 # Command Line Handlers
 ### in ""
@@ -64,21 +76,29 @@
 ### write ""
 ### read #
 
+***
+
 # System Library Management (nlang.lang.SysLib)
 
+***
 
 # File Library (nlang.file.File)
 ### BinaryFile/StringFile File.open(Path path, String mode)[^stringfile]
 ### String/Byte[] StringFile.read(long characters)
     
+***
+
 # Path Library (nlang.file.Path)
 ### new Path(directory)
+
+***
 
 # Exceptions
 ### throw[^throw] (new Exception())
 ### try[^try]
 ### catch[^catch] (Exception)
 
+***
 
 [^public]: Accessible from other files
 [^private]: Accessible to only local file
