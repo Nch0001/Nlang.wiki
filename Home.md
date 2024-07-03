@@ -17,10 +17,14 @@
 ### abstract[^abstract]
 ### facade[^facade]
 
+***
+
 # Logical Operators
 ### is[^is]
 ### or[^or]
 ### not[^not]
+
+***
 
 # Types
 ### NullType  [^nulltype]
